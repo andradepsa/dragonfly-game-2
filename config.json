@@ -1,11 +1,13 @@
 {
   "project": "Dragonfly Game",
   "discipline": "Game",
+  "disciplines": [
+    "Game"
+  ],
+  "discipline_code": "gam2",
   "volume": 2,
   "repository": "dragonfly-game-2",
-  "previous_volume": "dragonfly-game",
-  "active_until_full": "dragonfly-game",
-  "next_volume": "dragonfly-game-2",
+  "site_base": "https://andradepsa.github.io/dragonfly-game-2",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
